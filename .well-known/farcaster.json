@@ -1,0 +1,17 @@
+{
+  "accountAssociation": {
+    "header": "PASTE_PURPLE_HEADER_HERE",
+    "payload": "PASTE_PURPLE_PAYLOAD_HERE",
+    "signature": "PASTE_PURPLE_SIGNATURE_HERE"
+  },
+  "frame": {
+    "version": "next",
+    "name": "DesignMint Studio",
+    "iconUrl": "https://festygraphics.github.io/icon.png",
+    "homeUrl": "https://actionable-fall-9802.glide.page/dl/182c58",
+    "imageUrl": "https://festygraphics.github.io/cover.png",
+    "buttonTitle": "View",
+    "splashImageUrl": "https://festygraphics.github.io/splash.png",
+    "splashBackgroundColor": "#000000"
+  }
+}
